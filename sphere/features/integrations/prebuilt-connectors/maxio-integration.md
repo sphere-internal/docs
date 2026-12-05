@@ -84,9 +84,17 @@ Once you’ve selected these, click **Save** to finalize the webhook setup.
 
 <figure><img src="../../../.gitbook/assets/Maxio 12.png" alt=""><figcaption></figcaption></figure>
 
-4. Finally, go to the Tax menu in settings, select Sphere, and input your API keys
+4.  Finally, go to the Tax menu in settings, select Sphere, and input your API keys:
+
+    <figure><img src="../../../.gitbook/assets/image (49).png" alt=""><figcaption></figcaption></figure>
+
+    <figure><img src="../../../.gitbook/assets/image (48).png" alt=""><figcaption></figcaption></figure>
+
+    <figure><img src="../../../.gitbook/assets/image (51).png" alt=""><figcaption></figcaption></figure>
 
 
+
+You can then test your connection to Sphere!
 
 ***
 
