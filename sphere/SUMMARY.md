@@ -45,6 +45,7 @@
     * [Tabs Integration](features/integrations/prebuilt-connectors/tabs-integration.md)
     * [Xero Integration](features/integrations/prebuilt-connectors/xero-integration.md)
     * [Zuora Integration](features/integrations/prebuilt-connectors/zuora-integration.md)
+  * [MCP Server](features/integrations/mcp-server.md)
 * [Filing & Remittance](features/filing-and-remittance.md)
 * [Reports](features/reports/README.md)
   * [Transaction Export](features/reports/transaction-export.md)
