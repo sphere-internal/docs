@@ -12,6 +12,7 @@
     * [Tax Calculation](features/integrations/api/tax-calculation.md)
     * [Example Billing Flows with Stripe](features/integrations/api/example-billing-flows-with-stripe/README.md)
       * [Stripe-hosted Checkout](features/integrations/api/example-billing-flows-with-stripe/stripe-hosted-checkout.md)
+    * [Switch to Flexible Mode](features/integrations/api/switch-to-flexible-mode.md)
     * [Custom Checkout with Stripe Elements](features/integrations/api/custom-checkout-with-stripe-elements.md)
     * [Sphere-hosted Checkout](features/integrations/api/sphere-hosted-checkout.md)
     * [Stripe Integration API](features/integrations/api/stripe-integration-api/README.md)
