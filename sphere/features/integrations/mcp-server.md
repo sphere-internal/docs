@@ -67,7 +67,7 @@ Each call runs as the Sphere user who connected and is limited to the Organizati
 
 ### Exemption certificates
 
-<table><thead><tr><th width="260">Tool</th><th width="90">Access</th><th>What it does</th></tr></thead><tbody><tr><td><code>list_exemption_certificates</code></td><td>Read</td><td>List a Customer's Exemption Certificates by region.</td></tr><tr><td><code>create_exemption_certificate</code></td><td>Write</td><td>Add an Exemption Certificate to a Customer directly.</td></tr><tr><td><code>create_exemption_certificate_upload_url</code></td><td>Write</td><td>Update an Exemption Certificate to a Customer from an existing document, up to 5 MB in size.</td></tr></tbody></table>
+<table><thead><tr><th width="260">Tool</th><th width="90">Access</th><th>What it does</th></tr></thead><tbody><tr><td><code>list_exemption_certificates</code></td><td>Read</td><td>List a Customer's Exemption Certificates by region.</td></tr><tr><td><code>create_exemption_certificate</code></td><td>Write</td><td>Add an Exemption Certificate to a Customer directly.</td></tr><tr><td><code>create_exemption_certificate_upload_url</code></td><td>Write</td><td>Upload an Exemption Certificate to a Customer from an existing document, up to 5 MB in size.</td></tr></tbody></table>
 
 ### Reports
 
