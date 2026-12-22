@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Stripe Integration (Native)
 
 Downloading Sphere's Stripe app enables a.) seamless transaction data import and b.) live tax calculation within Stripe Billing and Checkout products. Speak with your Sphere account rep to determine your eligibility.
